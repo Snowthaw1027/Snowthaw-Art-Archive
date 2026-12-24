@@ -1,0 +1,55 @@
+# OS & Editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Python / Node / Tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+cache/
+saves/
+
+# Office temp & lock files
+~$*
+~WRL*.tmp
+*.tmp
+*.bak
+
+# Sensitive secrets & keys (defensive guard)
+*验证码*
+*.keystore
+android.json
+.env
+*.env
+*.env.*
+
+# Ren'Py compiled / logs
+*.rpyc
+*.log
+errors.txt
+traceback.txt
+
+# Raw local weights / archives
+*.ckpt
+*.pth
+*.zip
+
+# Heavy binary assets distributed via GitHub Releases (Zero-LFS strategy)
+/01_角色立绘与差分/
+/02_游戏BG/
+/03_游戏CG与插画/
+/04_动态壁纸与Live2D/待制作分层素材库/
+/04_动态壁纸与Live2D/Antigravity主题皮肤/
+/04_动态壁纸与Live2D/Live2D模型工程/终焉魔女的幸福_Live2D/
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/source/
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/raw_layers/
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/review/
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/wallpaper/assets/
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/wallpaper/preview.jpg
+/04_动态壁纸与Live2D/WebGL2_已完成可复现工程/*/scripts/*.png

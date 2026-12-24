@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vn-agent-studio.local/schemas/project_state.schema.json",
+  "title": "VN Project State",
+  "type": "object",
+  "required": ["schema_version", "project_id", "title", "created_at", "updated_at", "stages", "active_style_preset", "voice_provider"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project_id": { "type": "string", "pattern": "^[a-zA-Z0-9_-]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "created_at": { "type": "string" },
+    "updated_at": { "type": "string" },
+    "active_style_preset": { "type": "string" },
+    "voice_provider": { "type": "string", "enum": ["irodori_local", "gpt_sovits_local", "gemini_tts", "mock_tone"] },
+    "dynamic_tier": { "type": "string", "enum": ["tier1_static_atl", "tier2_dialogue_rig", "tier3_25d_live"] },
+    "stages": {
+      "type": "object",
+      "required": ["stage0_init", "stage1_story", "stage2_voice", "stage3_sprites", "stage4_bg_cg", "stage5_bgm_ui_25d", "stage6_renpy"],
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status"],
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": ["pending", "pilot_in_progress", "awaiting_human_gate", "approved_for_batch", "batch_complete", "verified"]
+          },
+          "gate_artifact": { "type": ["string", "null"] },
+          "human_confirmed": { "type": "boolean" },
+          "updated_at": { "type": ["string", "null"] },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "handoff_hashes": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

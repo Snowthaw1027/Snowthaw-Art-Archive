@@ -1,0 +1,60 @@
+version: "1.0.0"
+rationale: >-
+  复盘第一卷经验：3主角×9夸张语音槽位×27立绘差分导致部分情绪波动过大、用力过猛且声线易炸。
+  新工作流默认收敛为「克制双层情绪体系」：日常对白优先使用稳定微表情与4~6个主语音槽位，
+  高张力情绪仅在明确剧情节点触发。
+
+voice_slots:
+  daily_core:
+    - id: "neutral"
+      label: "自然常态"
+      energy: "low_mid"
+      usage: "日常对白、过渡与说明，占全卷约45%~55%"
+    - id: "warm"
+      label: "温和微笑"
+      energy: "mid"
+      usage: "友好互动、关切、轻快交流"
+    - id: "playful"
+      label: "轻快调侃"
+      energy: "mid_high"
+      usage: "得意、逗弄、轻喜剧互动（禁止过度破音）"
+    - id: "flustered"
+      label: "羞窘微慌"
+      energy: "mid_high"
+      usage: "害羞、嘴硬、轻度惊讶（控制在自然语速）"
+    - id: "serious"
+      label: "冷静严肃"
+      energy: "low_mid"
+      usage: "推理、战斗指令、对峙、重要承诺"
+    - id: "sad"
+      label: "低落忧伤"
+      energy: "low"
+      usage: "悲痛、愧疚、独处告白（注意音量RMS偏柔）"
+
+sprite_tiers:
+  daily_micro:
+    label: "高频日常微表情组"
+    recommended_share: "75%~85%"
+    examples: ["neutral", "neutral_side", "gentle", "curious", "think", "pout_soft", "serious"]
+  climax_expressive:
+    label: "低频高张力演出组"
+    recommended_share: "15%~25%"
+    examples: ["fluster_jump", "shock", "teary", "battle_guard", "angry_shout"]
+    rule: "仅在剧情转折、高潮或明确喜剧节拍触发，禁止在连续日常对话中频繁跳变。"
+
+character_tiers:
+  tier1_protagonist:
+    label: "核心主角（2~4人）"
+    workflow: "多版母图灰测 -> 人工定稿母图 -> A/B双模式差分小批灰测 -> 并发批量出图 -> 逐句细粒度选图"
+    voice_slots_count: "4~6"
+    sprite_count_target: "12~18"
+  tier2_supporting:
+    label: "重要配角"
+    workflow: "母图1~2版确认 -> 并发出4~6张差分 -> AI多模态过筛"
+    voice_slots_count: "2~3"
+    sprite_count_target: "4~6"
+  tier3_npc_monster_prop:
+    label: "NPC / 魔物 / 物件"
+    workflow: "直接套用锁定 style_dna.yaml 并发批跑 + AI自动过筛，仅异常项提请人工"
+    voice_slots_count: "0~1"
+    sprite_count_target: "1~2"

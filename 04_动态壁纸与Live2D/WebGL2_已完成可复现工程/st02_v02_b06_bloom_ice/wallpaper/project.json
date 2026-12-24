@@ -1,0 +1,33 @@
+{
+  "contentrating": "Everyone",
+  "description": "《终焉魔女的幸福》— 冰中开花（罗泽莉卡决战高潮）。四平面冰原视差、实时 FBO 冰镜角色倒影、天穹极光冰带波动、无畏笃定微笑与法杖玫瑰圣光绽放、中景冰面红玫瑰连锁点亮与破冰花瓣漩涡。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "冰中初绽 (默认)", "value": "0" },
+          { "label": "春意盎然 · 破冰 (高潮)", "value": "1" },
+          { "label": "霜镜接纳 (静谧余光)", "value": "2" }
+        ],
+        "order": 1,
+        "text": "氛围预设 (快捷键 1/2/3)",
+        "type": "combo",
+        "value": "0"
+      },
+      "parallax": { "fraction": false, "index": 1, "max": 150, "min": 0, "order": 2, "text": "2.5D 视差强度", "type": "slider", "value": 100 },
+      "wind": { "fraction": false, "index": 2, "max": 160, "min": 0, "order": 3, "text": "破冰春风强度", "type": "slider", "value": 100 },
+      "lighting": { "fraction": false, "index": 3, "max": 150, "min": 0, "order": 4, "text": "玫瑰圣光与树辉强度", "type": "slider", "value": 100 },
+      "fx_density": { "fraction": false, "index": 4, "max": 160, "min": 0, "order": 5, "text": "玫瑰花瓣与金尘密度", "type": "slider", "value": 100 },
+      "auto_perform": { "index": 5, "order": 6, "text": "自动破冰演出", "type": "bool", "value": true },
+      "fpslimit": { "fraction": false, "index": 6, "max": 60, "min": 0, "order": 7, "text": "帧率上限 (0=无限制)", "type": "slider", "value": 60 },
+      "schemecolor": { "order": 8, "text": "ui_browse_properties_scheme_color", "type": "color", "value": "0.86 0.48 0.58" }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "Fantasy", "Battle", "Interactive"],
+  "title": "终焉魔女的幸福 — 冰中开花 (罗泽莉卡)",
+  "type": "web",
+  "version": 1
+}

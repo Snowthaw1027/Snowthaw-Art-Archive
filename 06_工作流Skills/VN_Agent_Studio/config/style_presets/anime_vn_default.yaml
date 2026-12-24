@@ -1,0 +1,110 @@
+preset_id: "anime_vn_default"
+display_name: "日系商业视觉小说默认规范（第一卷实战沉淀版）"
+version: "1.0.0"
+
+sprite:
+  size: "1024x1536"
+  background: "transparent"
+  quality: "high"
+  positive_dna: >-
+    日系商业视觉小说高精度全身立绘，RGBA原生Alpha透明通道（头顶至双脚完整入画，四周留白）。
+    日系赛璐璐平涂与平面化表现，轮廓线（线稿）纤细偏淡；
+    头发与道具柔顺概括不细碎（简化细碎感但保持商业级高精度，绝非简陋色块图）。
+  negative_dna: >-
+    不要写实材质与细碎毛发，不要在空间结构上产生3D立体体积感，不要粗重深黑轮廓线，
+    不要通用二次元模板脸，不要文字、背景、水印、漫画网点或额外生物。
+  master_lock_rule: >-
+    先锁定全身正面基准母图（*_neutral_a.png），所有差分必须以母图为固定【图1】衍生，
+    绝不每张差分重新从原著插画起稿。
+  unlock_pose_rule: >-
+    100%锁死【图1母图】的脸型轮廓、五官比例、发型发量与服装款式；
+    但切勿照搬图1双脚并拢的正面站姿，请大胆做出3/4微侧身、错步、前倾或叉腰等自然动态。
+  prop_gravity_rule: >-
+    轻装/无重型皮带支点角色日常母图保持干净无挂剑；
+    武器差分必须改为双手五指实握剑柄或剑尖垂直点地拄剑，双剑须等长等大且剑柄剑身180度笔直共线。
+  templates:
+    structured_a: >-
+      【画风】{positive_dna}
+      【负面】{negative_dna}
+      【锁脸与人设·解放站姿】{unlock_pose_rule}
+      【当前差分与动态】{pose_and_expression}
+    natural_b: >-
+      请生成日系商业视觉小说高精度的RGBA透明底全身立绘（赛璐璐平面化平涂、线稿纤细偏淡、无3D写实感，头发柔顺概括且保持高精度）。
+      请100%锁死【图1母图】的脸型长相、发型和服装款式（不要照搬图1的正面并拢站姿），在此基础上表现：{pose_and_expression}。忽略参考图背景与文字。
+
+background:
+  size: "1536x864"
+  background: "opaque"
+  quality: "high"
+  max_per_group: 10
+  positive_dna: >-
+    16:9 日系商业视觉小说（剧场版动画美术监督级）纯背景原画，厚涂水彩空气感
+    （专为衬托2D赛璐璐立绘设计），轮廓线极细偏淡融入环境色，自然一点或微斜两点空间透视
+    （非夸张广角畸变），概括琐碎噪点但维持商业级高精度与清透光影反差，中下方地面平缓留位。
+  negative_dna: >-
+    不要写实照片/3D渲染感，不要粗黑/深灰墨线勾边，不要扁平低幼赛璐璐色块图，
+    不要呆板正面立面墙，不要繁琐细碎噪点，严禁出现任何人物、动物、魔物或文字。
+  variant_lock_template: >-
+    【锁死几何】100%严格沿用母图 {parent_id} 的全部几何结构与淡线稿厚涂画风；
+    【时段/状态变更】仅将时段光影改为：{time_and_mood_delta}。
+    【负面】无粗黑边，无人物、动物、魔物或文字。
+  theme_groups:
+    - "forest_sunny"
+    - "pastoral_village_river"
+    - "forest_dark_mist_scorch"
+    - "cave_cliff_camp"
+    - "guild_and_core_indoor"
+    - "cottage_tavern_workshop"
+    - "town_street_exterior"
+    - "special_and_epilogue"
+
+cg:
+  size: "1536x864"
+  background: "opaque"
+  quality: "high"
+  positive_dna: >-
+    16:9 日系商业视觉小说全画幅事件CG，角色为清透2D赛璐璐平涂、背景为空气感厚涂水彩，
+    角色与背景处于同一环境光源下自然融合，轮廓线纤细柔和，光影层次通透。
+  negative_dna: >-
+    不要写实照片或3D渲染感，不要粗黑漫画描边，不要漫符气泡与速度线，
+    不要文字、水印、UI边框、简体中文招牌、额外路人或多余肢体。
+  ref_isolation_rules:
+    forbid_categories_with_character_master:
+      - "背景画风参考"
+      - "人物画风参考"
+    rationale: >-
+      第一卷实战铁律：同一步同时传入「角色母图 + 空场景背景画风图」会触发抠图塞背景模式，
+      导致场景被咖啡馆/训练场夺舍；传入「陌生少女大特写人物画风图」会导致主角串台。
+      正确解法：①先生成对应场景的无人空BG，再以「空BG + 角色母图」合图；②或先成图再单图局部Edit换背景。
+  templates:
+    structured_a: >-
+      【统一画风】{positive_dna}
+      【统一负面】{negative_dna}
+      【参考图严格对齐】{ref_alignment}
+      【CG画面内容】{scene_description}
+
+high_risk_words:
+  - word: "吐魂"
+    reason: "容易触发字面语义，额外多画出一只白色小幽灵（CG16踩坑）"
+    replacement: "虚脱、瘫软、失魂落魄的神情"
+  - word: "双手横剑"
+    reason: "容易画成左手抓锋利剑刃或长出第三只手（CG08踩坑）"
+    replacement: "右手单握剑柄，左手自然向后护住身后同伴"
+  - word: "不拔刃"
+    reason: "否定式描述容易让模型直接不画剑也不画鞘（CG32踩坑）"
+    replacement: "左腰外侧清晰挂载一对带鞘180度笔直剑鞘"
+  - word: "ω形"
+    reason: "会画出夸张的 :3 卡通大猫嘴"
+    replacement: "自然小巧的浅笑唇线"
+  - word: "W形"
+    reason: "会画出夸张的卡通猫嘴"
+    replacement: "自然小巧的浅笑唇线"
+  - word: "猫猫嘴"
+    reason: "会画出夸张的卡通猫嘴"
+    replacement: "自然小巧的浅笑唇线"
+  - word: "立正"
+    reason: "会锁死角色正面双脚并拢站姿"
+    replacement: "3/4微侧身错步站立"
+  - word: "双脚并拢"
+    reason: "会导致全部差分像军姿站桩"
+    replacement: "双脚前后自然错步，重心落单腿"

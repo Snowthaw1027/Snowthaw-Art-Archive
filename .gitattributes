@@ -1,0 +1,27 @@
+# Standard line-ending handling (Zero Git LFS — overview sheets commit via regular Git)
+* text=auto
+
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.csv text eol=lf
+*.toml text eol=lf
+*.rpy text eol=lf
+*.ps1 text eol=crlf
+
+# Binary assets (no LFS filter)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.moc3 binary
+*.zip binary

@@ -1,0 +1,104 @@
+{
+  "contentrating": "Everyone",
+  "description": "旗舰级双形态无缝切换 2.5D 动态壁纸：「现实·万魔殿 ↔ 梦境·夕阳晚宴」。内置双离屏 FBO 亚像素五官锁死对齐（Anamorphic Dolly-Breath）、双向光流慢眨眼、恶魔双角/大尾/烛台余烬消散过渡、古银铃铛物理单摆、钻石星芒闪烁、晚风玫瑰常春藤解耦摇曳、双域实时烛火/夕阳体积光，以及电影自动呼吸切换与光标维度裂隙窥镜模式。点击画面或按空格可即时切换形态。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "blink_on_switch": {
+        "order": 103,
+        "text": "切换时慢眨眼桥接 (Blink Bridge)",
+        "type": "bool",
+        "value": true
+      },
+      "cycle_interval": {
+        "fraction": false,
+        "max": 30,
+        "min": 8,
+        "order": 101,
+        "text": "单形态停留秒数 (Cycle Interval)",
+        "type": "slider",
+        "value": 14
+      },
+      "fpslimit": {
+        "index": 1,
+        "options": [
+          { "label": "30 FPS (Eco)", "value": "30" },
+          { "label": "60 FPS (Smooth)", "value": "60" }
+        ],
+        "order": 108,
+        "text": "Frame Rate Limit",
+        "type": "combo",
+        "value": "60"
+      },
+      "lighting": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 106,
+        "text": "氛围光影与体积光 (Lighting)",
+        "type": "slider",
+        "value": 100
+      },
+      "morph_speed": {
+        "fraction": false,
+        "max": 200,
+        "min": 50,
+        "order": 102,
+        "text": "形态过渡速度 % (Morph Speed)",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 104,
+        "text": "视差与视线追踪 (Parallax & Gaze)",
+        "type": "slider",
+        "value": 100
+      },
+      "particles": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 107,
+        "text": "余烬与花瓣粒子 (Particles)",
+        "type": "slider",
+        "value": 100
+      },
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.78 0.48 0.62"
+      },
+      "transition_mode": {
+        "index": 0,
+        "options": [
+          { "label": "电影呼吸周期 + 点击切换 (Auto & Click)", "value": "0" },
+          { "label": "光标维度裂隙窥镜 (Cursor Portal Lens)", "value": "1" },
+          { "label": "锁定现实 · 万魔殿 (Lock Demon)", "value": "2" },
+          { "label": "锁定梦境 · 夕阳晚宴 (Lock Dream)", "value": "3" }
+        ],
+        "order": 100,
+        "text": "形态切换模式 (Transition Mode)",
+        "type": "combo",
+        "value": "0"
+      },
+      "wind": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 105,
+        "text": "发丝衣袂与晚风 (Wind & Physics)",
+        "type": "slider",
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "2.5D", "Interactive", "Dual Form"],
+  "title": "虚构双形态 · 万魔殿 ↔ 夕阳晚宴",
+  "type": "web",
+  "version": 1
+}

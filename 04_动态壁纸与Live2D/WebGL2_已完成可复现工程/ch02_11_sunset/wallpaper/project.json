@@ -1,0 +1,67 @@
+{
+  "contentrating": "Everyone",
+  "description": "Panoramic 3-character sunset farewell 2.5D live wallpaper from cg_ch02_11 featuring procedural shimmering river water ripples, sunset god-rays, coupled hand-clasp parallax preventing separation, billowing cloaks & translucent spirit sleeves, floating golden farewell petals, cat-ear twitches, gentle blinking, foreground meadow wildflowers, and an optional looping video background slot.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "fpslimit": {
+        "index": 1,
+        "options": [
+          { "label": "30 FPS (Eco)", "value": "30" },
+          { "label": "60 FPS (Smooth)", "value": "60" }
+        ],
+        "order": 104,
+        "text": "Frame Rate Limit",
+        "type": "combo",
+        "value": "60"
+      },
+      "lighting": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 103,
+        "text": "Sunset Rays & Spirit Glow",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 100,
+        "text": "Parallax Strength",
+        "type": "slider",
+        "value": 100
+      },
+      "particles": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 101,
+        "text": "Golden Farewell Petals",
+        "type": "slider",
+        "value": 100
+      },
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.86 0.72 0.84"
+      },
+      "wind": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 102,
+        "text": "Evening Breeze & Water",
+        "type": "slider",
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "2.5D", "Interactive"],
+  "title": "Sunset Farewell — 2.5D Live Wallpaper",
+  "type": "web",
+  "version": 1
+}

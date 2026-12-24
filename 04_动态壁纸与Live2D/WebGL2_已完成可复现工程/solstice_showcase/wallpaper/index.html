@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>冬至双卷 · 卷二 — 硝子雪室 (NO.04 · SOLSTICE V2)</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%; height: 100%;
+      overflow: hidden;
+      background: #e9eef6;
+      user-select: none;
+      -webkit-user-select: none;
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK SC", "Songti SC", "Georgia", serif;
+    }
+    #stage {
+      display: block;
+      width: 100vw;
+      height: 100vh;
+      cursor: default;
+    }
+    /* Windows taskbar-safe top-right capsule (fully hidden at rest) */
+    #ui-dock {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 20;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 6px;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition: opacity 0.36s ease, transform 0.36s ease;
+      pointer-events: none;
+    }
+    #ui-dock.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    #ui-dock.disabled {
+      display: none !important;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      letter-spacing: 0.05em;
+      backdrop-filter: blur(12px) saturate(1.15);
+      -webkit-backdrop-filter: blur(12px) saturate(1.15);
+      transition: background 0.45s ease, color 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease;
+    }
+    #ui-dock.theme-c1 .pill {
+      background: rgba(244, 249, 255, 0.78);
+      color: #24365a;
+      border: 1px solid rgba(114, 146, 206, 0.38);
+      box-shadow: 0 6px 20px rgba(42, 68, 120, 0.14);
+    }
+    #ui-dock.theme-c2 .pill {
+      background: rgba(246, 245, 243, 0.84);
+      color: #2b2a30;
+      border: 1px solid rgba(72, 72, 78, 0.32);
+      box-shadow: 0 6px 20px rgba(24, 24, 28, 0.12);
+    }
+    .btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: inherit;
+      font-family: inherit;
+      font-size: 10.5px;
+      letter-spacing: 0.04em;
+      padding: 3px 7px;
+      border-radius: 999px;
+      cursor: pointer;
+      opacity: 0.76;
+      transition: opacity 0.2s ease, background 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { opacity: 1; }
+    #ui-dock.theme-c1 .btn.active {
+      opacity: 1;
+      background: rgba(88, 122, 198, 0.20);
+      color: #19294d;
+    }
+    #ui-dock.theme-c2 .btn.active {
+      opacity: 1;
+      background: rgba(176, 36, 44, 0.15);
+      color: #981d25;
+    }
+    .btn-icon {
+      padding: 2px 6px;
+      font-size: 11.5px;
+    }
+    .sep {
+      width: 1px;
+      height: 12px;
+      opacity: 0.24;
+      background: currentColor;
+    }
+    .stage-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0 3px;
+    }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      border: 1px solid currentColor;
+      opacity: 0.45;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .dot:hover { opacity: 0.95; transform: scale(1.22); }
+    .dot.filled {
+      opacity: 1;
+      background: currentColor;
+    }
+    #ui-dock.theme-c2 .dot.filled {
+      background: #a81d26;
+      border-color: #a81d26;
+    }
+    .hint {
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
+      opacity: 0.72;
+      font-family: "Consolas", "Courier New", monospace;
+      pointer-events: none;
+    }
+    #ui-dock.theme-c1 .hint { color: #24365a; text-shadow: 0 1px 4px rgba(255,255,255,0.75); }
+    #ui-dock.theme-c2 .hint { color: #2e2d34; text-shadow: 0 1px 4px rgba(255,255,255,0.85); }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+
+  <div id="ui-dock" class="theme-c1" aria-label="Solstice Showcase Controls">
+    <div class="pill">
+      <button class="btn" data-preset="0" title="1">敲击裂解</button>
+      <button class="btn" data-preset="1" title="2">晴雪正午</button>
+      <button class="btn" data-preset="2" title="3">惨白废稿</button>
+      <button class="btn" data-preset="3" title="4">棱镜窥窗</button>
+      <button class="btn" data-preset="4" title="5">退稿循环</button>
+      <span class="sep"></span>
+      <span class="stage-dots" title="钟罩裂解阶数 (0 / 1 / 2 / 3)">
+        <span class="dot" data-stage="0"></span>
+        <span class="dot" data-stage="1"></span>
+        <span class="dot" data-stage="2"></span>
+        <span class="dot" data-stage="3"></span>
+      </span>
+      <button class="btn" id="btn-morph" title="Space">晴雪 ↔ 废稿</button>
+      <span class="sep"></span>
+      <button class="btn" id="btn-notes" title="T">批注</button>
+      <button class="btn btn-icon" id="btn-mute" title="M">🔊</button>
+    </div>
+    <div class="hint" id="ui-hint">三击钟罩炸裂 · 轻触废稿显独白 · 拨星链或抚耳碎镜重圆</div>
+  </div>
+
+  <script src="rig.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>

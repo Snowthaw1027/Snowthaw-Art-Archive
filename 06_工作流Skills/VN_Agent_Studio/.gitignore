@@ -1,0 +1,59 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Ren'Py compiled/runtime artifacts
+*.rpyc
+*.rpyb
+cache/
+saves/
+errors.txt
+traceback.txt
+log.txt
+lint_out.txt
+
+# Studio runtime caches, logs, outputs & demo build
+local_cache/
+outputs/
+logs/
+examples/mini_vn_demo/build/
+tmp/
+.pytest_cache/
+
+# Large binary media & model weights (tracked via manifest + SHA256, never Git)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.psd
+*.wav
+*.ogg
+*.mp3
+*.flac
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.ckpt
+*.pth
+*.safetensors
+*.bin
+*.pt
+*.zip
+*.7z
+*.tar.gz
+*.moc3
+
+# Secrets & local env
+.env
+.env.*
+*.local.yaml
+*.local.json

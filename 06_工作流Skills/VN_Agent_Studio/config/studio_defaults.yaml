@@ -1,0 +1,68 @@
+studio_version: "0.1.0"
+
+paths:
+  # Read-only reference tools & libraries on this workstation
+  renpy_sdk: "<USER_HOME>/Desktop/renpy-8.5.3-sdk"
+  ffmpeg: "ffmpeg"
+  gpt_sovits_root: "<USER_HOME>/Desktop/GPT-SoVITS-v2pro-20250604-nvidia50"
+  voice_master_library: "<USER_HOME>/Desktop/语音资源2"
+  legacy_prompt_library: "<USER_HOME>/Desktop/提示词工程"
+
+image_api:
+  mode: "responses"  # responses (prefix caching) | images (direct)
+  base_url: "https://api.openai.com/v1"
+  api_key_env: "OPENAI_API_KEY"
+  main_model: "gpt-6-luna"
+  image_model: "gpt-image-2.5-sunburst"
+  draft_image_model: "gpt-image-2.5-flare"
+  cache_mode: "implicit"
+  cache_ttl: "30m"
+  max_workers: 3
+  max_retries: 3
+  max_qc_retries: 2
+  request_timeout_s: 300
+  sprite_size: "1024x1536"
+  bg_size: "1536x864"
+  cg_size: "1536x864"
+
+voice:
+  default_provider: "irodori_local"  # irodori_local | gpt_sovits_local | gemini_tts | mock_tone
+  irodori_local:
+    base_url: "http://127.0.0.1:8000"
+    endpoint: "/tts"
+    timeout_s: 120
+    default_lang: "ja"
+  gpt_sovits_local:
+    base_url: "http://127.0.0.1:9880"
+    timeout_s: 120
+    default_lang: "ja"
+  gemini_tts:
+    api_key_env: "GEMINI_API_KEY"
+    model: "gemini-3.8-flash-tts"
+    timeout_s: 120
+  loudness:
+    standard_dialogue_rms: 0.084
+    monologue_whisper_rms: 0.046
+    peak_limit: 0.89125
+  lip_sync_fps: 25
+  max_ref_duration_s: 8.0
+  min_ref_duration_s: 0.1
+
+bgm:
+  target_lufs: -16.0
+  target_tp: -1.5
+  fade_in_s: 1.5
+  fade_out_s: 2.0
+  variants_per_mood: 3
+  lyria_model: "lyria-4"
+
+story:
+  max_narration_run: 5
+  web_pack_batch_size: 200
+  default_bilingual: true
+
+dynamic_25d:
+  default_tier: "tier1_static_atl"  # tier1_static_atl | tier2_dialogue_rig | tier3_25d_live
+  max_nb3_layers_per_batch: 9
+  hair_top_y_ratio: 0.45
+  hair_crown_cutoff_ratio: 0.17

@@ -1,0 +1,168 @@
+{
+  "contentrating": "Everyone",
+  "description": "《冬至双卷 · 卷二》V2 旗舰双形态 2.5D 动态壁纸：「硝子雪室 · 晴雪午后 ↔ 退稿残纸」。2026-12-22 冬至，融合三击钟罩手绘蛛网裂纹与 3 秒炸裂演出、外部冷寂废稿 vs 碎玻璃内鲜活实时晴雪强反差、单调相位猫尾/耳尖同步与人物轮廓前置褪色（零右侧滞后）、同网格 UV 焊死朱红校对批注与高对比独白、实体博物档案纸签、凝视回焦脆弱解离微表情、江户切子棱镜簇护脸窥镜、右上安全区自动隐身胶囊、极克制离线 Web Audio 声景与系统音频微光响应。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "annotations": {
+        "index": 1,
+        "options": [
+          { "label": "关闭 (Off)", "value": "0" },
+          { "label": "废稿稀疏批注 (Subtle Draft Notes)", "value": "1" },
+          { "label": "退稿循环剧场 (Recursive Loop)", "value": "2" }
+        ],
+        "order": 103,
+        "text": "动态废稿批注与独白 (Diegetic Notes)",
+        "type": "combo",
+        "value": "1"
+      },
+      "audio_ambient_vol": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 112,
+        "text": "环境音音量 % (Ambient Volume)",
+        "type": "slider",
+        "value": 25
+      },
+      "audio_enabled": {
+        "order": 111,
+        "text": "离线环境音与交互音效 (Web Audio)",
+        "type": "bool",
+        "value": true
+      },
+      "audio_sfx_vol": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 113,
+        "text": "交互音效音量 % (SFX Volume)",
+        "type": "slider",
+        "value": 30
+      },
+      "blink_on_switch": {
+        "order": 104,
+        "text": "切换时慢眨眼桥接 (Blink Bridge)",
+        "type": "bool",
+        "value": true
+      },
+      "cycle_interval": {
+        "fraction": false,
+        "max": 45,
+        "min": 8,
+        "order": 101,
+        "text": "自动轮换停留秒数 (Cycle Interval)",
+        "type": "slider",
+        "value": 16
+      },
+      "fpslimit": {
+        "index": 1,
+        "options": [
+          { "label": "30 FPS (Eco)", "value": "30" },
+          { "label": "60 FPS (Smooth)", "value": "60" }
+        ],
+        "order": 120,
+        "text": "Frame Rate Limit",
+        "type": "combo",
+        "value": "60"
+      },
+      "lighting": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 107,
+        "text": "正午光束与折射光影 (Lighting)",
+        "type": "slider",
+        "value": 100
+      },
+      "media_whisper": {
+        "order": 115,
+        "text": "当前曲目极淡显影 (Media Title Whisper)",
+        "type": "bool",
+        "value": false
+      },
+      "morph_speed": {
+        "fraction": false,
+        "max": 200,
+        "min": 50,
+        "order": 102,
+        "text": "碎裂与形态过渡速度 % (Morph Speed)",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 105,
+        "text": "视差与重力系追视 (Parallax & Gaze)",
+        "type": "slider",
+        "value": 100
+      },
+      "particles": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 108,
+        "text": "晴雪与干花屑粒子 (Particles)",
+        "type": "slider",
+        "value": 100
+      },
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "01 · 敲击裂解 · 三段仪式 (Progressive Shatter)", "value": "0" },
+          { "label": "02 · 晴雪正午 · 静谧日常 (Noon Snowroom)", "value": "1" },
+          { "label": "03 · 惨白废稿 · 标本解离 (Archived Draft)", "value": "2" },
+          { "label": "04 · 棱镜窥窗 · 切子折射 (Prism Cluster Lens)", "value": "3" },
+          { "label": "05 · 退稿循环 · 剧场模式 (Loop Cinema)", "value": "4" }
+        ],
+        "order": 100,
+        "text": "预设场景模式 (Preset)",
+        "type": "combo",
+        "value": "0"
+      },
+      "realtime_hijack": {
+        "order": 116,
+        "text": "现实时间同步 / 23:59 彩蛋 (Realtime Egg)",
+        "type": "bool",
+        "value": false
+      },
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.52 0.62 0.88"
+      },
+      "show_ui": {
+        "order": 109,
+        "text": "常驻右上标本控制栏 (Always Show Capsule)",
+        "type": "bool",
+        "value": false
+      },
+      "sys_audio_react": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 114,
+        "text": "系统音频极轻晶闪响应 % (Audio React)",
+        "type": "slider",
+        "value": 35
+      },
+      "wind": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 106,
+        "text": "发丝星链与石蒜微风 (Wind & Physics)",
+        "type": "slider",
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "2.5D", "Interactive", "Dual Form", "Glass Shatter"],
+  "title": "冬至双卷 · 卷二 — 晴雪与废稿 (NO.04 · SOLSTICE)",
+  "type": "web",
+  "version": 2
+}

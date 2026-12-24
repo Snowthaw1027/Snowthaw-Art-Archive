@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vn-agent-studio.local/schemas/story_direction.schema.json",
+  "title": "Ren'Py Story Direction Map",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["source_bg", "cast", "emotions", "speaker_actor"],
+    "properties": {
+      "source_bg": { "type": "string" },
+      "source_cg": { "type": ["string", "null"] },
+      "spec_bg": { "type": "string" },
+      "spec_cg": { "type": ["string", "null"] },
+      "cold_tint": { "type": "boolean" },
+      "cast": { "type": "array", "items": { "type": "string" } },
+      "emotions": {
+        "type": "object",
+        "additionalProperties": { "type": "string" }
+      },
+      "speaker_actor": { "type": ["string", "null"] },
+      "motion": { "type": ["string", "null"] },
+      "bgm_mood": { "type": ["string", "null"] },
+      "ambient": { "type": ["string", "null"] },
+      "sfx_cue": { "type": ["string", "null"] }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vn-agent-studio.local/schemas/master_script.schema.json",
+  "title": "VN Master Script",
+  "type": "object",
+  "required": ["schema_version", "project_id", "volume", "chapters", "segments"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project_id": { "type": "string" },
+    "volume": { "type": "string" },
+    "revision": { "type": "string" },
+    "source_file": { "type": "string" },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter_id", "title"],
+        "properties": {
+          "chapter_id": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" }
+        }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pid", "chapter_id", "speaker", "cn_text"],
+        "properties": {
+          "pid": { "type": "string", "pattern": "^V\\d+-CH\\d+-P\\d{4}$" },
+          "chapter_id": { "type": "string" },
+          "speaker": { "type": "string" },
+          "speaker_actor": { "type": "string" },
+          "cn_text": { "type": "string" },
+          "jp_text": { "type": "string" },
+          "is_dialogue": { "type": "boolean" },
+          "is_monologue": { "type": "boolean" },
+          "emotion_slot": { "type": "string" },
+          "sprite_variant": { "type": "string" },
+          "present_cast": { "type": "array", "items": { "type": "string" } },
+          "location": { "type": "string" },
+          "time_of_day": { "type": "string", "enum": ["dawn", "day", "dusk", "night", "indoor", "unknown"] },
+          "bg_id": { "type": ["string", "null"] },
+          "cg_id": { "type": ["string", "null"] },
+          "bgm_mood": { "type": ["string", "null"] },
+          "ambient": { "type": ["string", "null"] },
+          "sfx_cue": { "type": ["string", "null"] },
+          "motion": { "type": ["string", "null"] },
+          "pacing_flag": { "type": ["string", "null"] },
+          "delete_candidate": { "type": "boolean" },
+          "needs_revoice": { "type": "boolean" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

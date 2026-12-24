@@ -1,0 +1,8 @@
+{
+  "build": {
+    "directory_name": "vn_studio_project",
+    "executable_name": "vn_studio_project",
+    "include_update": false,
+    "packages": ["pc"]
+  }
+}

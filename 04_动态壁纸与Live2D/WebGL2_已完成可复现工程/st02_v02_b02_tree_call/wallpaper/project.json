@@ -1,0 +1,89 @@
+{
+  "contentrating": "Everyone",
+  "description": "《终焉魔女的幸福》— 世界树的呼唤（罗泽莉卡）。魔力被世界树强行抽离、枝条缠绕拉扯之际，无声呼唤并立誓归来的悲壮瞬间：5层光学流眨眼与泪光凝望、无声呼唤/隐忍决意微表情、反向螺旋光带与魔力抽离光尘流动。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "魔力抽离 (默认)", "value": "0" },
+          { "label": "无声呼唤 (强风激荡)", "value": "1" },
+          { "label": "余光立誓 (沉寂薄暮)", "value": "2" }
+        ],
+        "order": 1,
+        "text": "氛围预设 (快捷键 1/2/3)",
+        "type": "combo",
+        "value": "0"
+      },
+      "parallax": {
+        "fraction": false,
+        "index": 1,
+        "max": 150,
+        "min": 0,
+        "order": 2,
+        "text": "2.5D 视差强度",
+        "type": "slider",
+        "value": 100
+      },
+      "wind": {
+        "fraction": false,
+        "index": 2,
+        "max": 160,
+        "min": 0,
+        "order": 3,
+        "text": "高空拉扯气流强度",
+        "type": "slider",
+        "value": 100
+      },
+      "lighting": {
+        "fraction": false,
+        "index": 3,
+        "max": 150,
+        "min": 0,
+        "order": 4,
+        "text": "世界树脉动光影",
+        "type": "slider",
+        "value": 100
+      },
+      "fx_density": {
+        "fraction": false,
+        "index": 4,
+        "max": 160,
+        "min": 0,
+        "order": 5,
+        "text": "花瓣与抽离光尘密度",
+        "type": "slider",
+        "value": 100
+      },
+      "auto_perform": {
+        "index": 5,
+        "order": 6,
+        "text": "自动情绪演出",
+        "type": "bool",
+        "value": true
+      },
+      "fpslimit": {
+        "fraction": false,
+        "index": 6,
+        "max": 60,
+        "min": 0,
+        "order": 7,
+        "text": "帧率上限 (0=无限制)",
+        "type": "slider",
+        "value": 60
+      },
+      "schemecolor": {
+        "order": 8,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.91 0.72 0.80"
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "Fantasy", "Emotional", "Interactive"],
+  "title": "终焉魔女的幸福 — 世界树的呼唤 (罗泽莉卡)",
+  "type": "web",
+  "version": 1
+}

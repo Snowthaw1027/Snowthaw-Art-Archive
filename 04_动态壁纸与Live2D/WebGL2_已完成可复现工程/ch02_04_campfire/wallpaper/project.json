@@ -1,0 +1,67 @@
+{
+  "contentrating": "Everyone",
+  "description": "Atmospheric dual-light night campfire 2.5D live wallpaper from cg_ch02_04 featuring flickering warm campfire vs cool moonlight rim lighting, swinging tent lantern, breathing & blinking slime mascot, coupled chin-hand listening animation, cat-ear twitches, lazy tail wag, animated flames & embers, glowing emerald staff crystal, and twinkling starry sky.",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "fpslimit": {
+        "index": 1,
+        "options": [
+          { "label": "30 FPS (Eco)", "value": "30" },
+          { "label": "60 FPS (Smooth)", "value": "60" }
+        ],
+        "order": 104,
+        "text": "Frame Rate Limit",
+        "type": "combo",
+        "value": "60"
+      },
+      "lighting": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 103,
+        "text": "Firelight & Moonlight Glow",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 100,
+        "text": "Parallax Strength",
+        "type": "slider",
+        "value": 100
+      },
+      "particles": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 101,
+        "text": "Embers & Moon Dust",
+        "type": "slider",
+        "value": 100
+      },
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.24 0.22 0.36"
+      },
+      "wind": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 102,
+        "text": "Night Breeze & Tail",
+        "type": "slider",
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "2.5D", "Interactive"],
+  "title": "Campfire Night — 2.5D Live Wallpaper",
+  "type": "web",
+  "version": 1
+}

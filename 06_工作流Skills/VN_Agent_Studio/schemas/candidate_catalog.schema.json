@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vn-agent-studio.local/schemas/candidate_catalog.schema.json",
+  "title": "Candidate Asset Review Catalog",
+  "type": "object",
+  "required": ["schema_version", "candidates"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "project_id": { "type": "string" },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "slot", "path", "sha256", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["bg", "cg", "character"] },
+          "slot": { "type": "string" },
+          "label": { "type": "string" },
+          "path": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+          "width": { "type": "integer" },
+          "height": { "type": "integer" },
+          "status": { "type": "string" },
+          "source": { "type": "object" },
+          "review": {
+            "type": "object",
+            "properties": {
+              "reviewed": { "type": "boolean" },
+              "qa_status": { "type": "string" },
+              "summary": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

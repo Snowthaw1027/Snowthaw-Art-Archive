@@ -1,0 +1,442 @@
+{
+  "generated_at": "2026-12-24T23:20:46",
+  "repo_name": "Snowthaw-Art-Archive",
+  "total_files": 5868,
+  "total_mb": 4099.57,
+  "total_release_zips": 21,
+  "total_release_zip_mb": 4060.49,
+  "by_category": {
+    ".gitattributes": {
+      "files": 1,
+      "mb": 0.0
+    },
+    ".gitignore": {
+      "files": 1,
+      "mb": 0.0
+    },
+    "00_全览图与索引": {
+      "files": 17,
+      "mb": 29.47
+    },
+    "01_角色立绘与差分": {
+      "files": 1779,
+      "mb": 1078.64
+    },
+    "02_游戏BG": {
+      "files": 302,
+      "mb": 692.81
+    },
+    "03_游戏CG与插画": {
+      "files": 381,
+      "mb": 664.77
+    },
+    "04_动态壁纸与Live2D": {
+      "files": 3168,
+      "mb": 1632.31
+    },
+    "05_提示词与设定": {
+      "files": 49,
+      "mb": 0.79
+    },
+    "06_工作流Skills": {
+      "files": 169,
+      "mb": 0.77
+    },
+    "README.md": {
+      "files": 1,
+      "mb": 0.01
+    }
+  },
+  "by_level2": {
+    ".gitattributes": {
+      "files": 1,
+      "mb": 0.0
+    },
+    ".gitignore": {
+      "files": 1,
+      "mb": 0.0
+    },
+    "00_全览图与索引/01_总览_角色立绘_魔物使之女.jpg": {
+      "files": 1,
+      "mb": 4.04
+    },
+    "00_全览图与索引/02_总览_角色立绘_终焉魔女与短篇视觉小说.jpg": {
+      "files": 1,
+      "mb": 2.69
+    },
+    "00_全览图与索引/03_总览_角色立绘_猫和老鼠16位AI模型娘Q版.jpg": {
+      "files": 1,
+      "mb": 1.78
+    },
+    "00_全览图与索引/04_总览_角色立绘_Gemini与AI拟人企划.jpg": {
+      "files": 1,
+      "mb": 2.07
+    },
+    "00_全览图与索引/05_总览_游戏BG_魔物使之女.jpg": {
+      "files": 1,
+      "mb": 2.16
+    },
+    "00_全览图与索引/06_总览_游戏BG_终焉魔女的幸福_上.jpg": {
+      "files": 1,
+      "mb": 3.4
+    },
+    "00_全览图与索引/06_总览_游戏BG_终焉魔女的幸福_下.jpg": {
+      "files": 1,
+      "mb": 3.59
+    },
+    "00_全览图与索引/07_总览_游戏BG_短篇项目与告别曲场景.jpg": {
+      "files": 1,
+      "mb": 1.08
+    },
+    "00_全览图与索引/08_总览_游戏CG_魔物使之女.jpg": {
+      "files": 1,
+      "mb": 2.41
+    },
+    "00_全览图与索引/09_总览_游戏CG_终焉魔女与短篇与告别曲精选.jpg": {
+      "files": 1,
+      "mb": 3.07
+    },
+    "00_全览图与索引/10_总览_动态壁纸成品合集.jpg": {
+      "files": 1,
+      "mb": 0.99
+    },
+    "00_全览图与索引/11_诊断对比_动态壁纸多层头发叠层案例.jpg": {
+      "files": 1,
+      "mb": 0.74
+    },
+    "00_全览图与索引/ASSET_CATALOG.csv": {
+      "files": 1,
+      "mb": 1.36
+    },
+    "00_全览图与索引/INVENTORY_SUMMARY.json": {
+      "files": 1,
+      "mb": 0.01
+    },
+    "00_全览图与索引/__pycache__": {
+      "files": 1,
+      "mb": 0.03
+    },
+    "00_全览图与索引/build_contact_sheets.py": {
+      "files": 1,
+      "mb": 0.02
+    },
+    "00_全览图与索引/整理说明与排除清单.md": {
+      "files": 1,
+      "mb": 0.01
+    },
+    "01_角色立绘与差分/Gemini与AI拟人企划": {
+      "files": 108,
+      "mb": 355.18
+    },
+    "01_角色立绘与差分/噪点审查官_GlitchInspector": {
+      "files": 35,
+      "mb": 26.58
+    },
+    "01_角色立绘与差分/廉洁微电影_Snowthaw1439": {
+      "files": 12,
+      "mb": 14.46
+    },
+    "01_角色立绘与差分/猫和老鼠_AI模型娘Q版": {
+      "files": 596,
+      "mb": 292.08
+    },
+    "01_角色立绘与差分/终焉魔女的幸福_Snowthaw02": {
+      "files": 88,
+      "mb": 114.5
+    },
+    "01_角色立绘与差分/魔物使之女_MamonoV01": {
+      "files": 940,
+      "mb": 275.85
+    },
+    "02_游戏BG/Gemini告别曲_场景与道具": {
+      "files": 21,
+      "mb": 29.16
+    },
+    "02_游戏BG/噪点审查官_GlitchInspector": {
+      "files": 12,
+      "mb": 14.74
+    },
+    "02_游戏BG/廉洁微电影_Snowthaw1439": {
+      "files": 14,
+      "mb": 16.14
+    },
+    "02_游戏BG/终焉魔女的幸福_Snowthaw02": {
+      "files": 180,
+      "mb": 420.08
+    },
+    "02_游戏BG/魔物使之女_MamonoV01": {
+      "files": 75,
+      "mb": 212.69
+    },
+    "03_游戏CG与插画/AI社区漫画与二创": {
+      "files": 8,
+      "mb": 11.43
+    },
+    "03_游戏CG与插画/Gemini38Flash告别曲_主视觉与精选插画": {
+      "files": 227,
+      "mb": 391.84
+    },
+    "03_游戏CG与插画/动态壁纸母版插画": {
+      "files": 9,
+      "mb": 22.38
+    },
+    "03_游戏CG与插画/噪点审查官_GlitchInspector": {
+      "files": 4,
+      "mb": 9.8
+    },
+    "03_游戏CG与插画/廉洁微电影_Snowthaw1439": {
+      "files": 9,
+      "mb": 13.23
+    },
+    "03_游戏CG与插画/终焉魔女的幸福_Snowthaw02": {
+      "files": 65,
+      "mb": 79.69
+    },
+    "03_游戏CG与插画/魔物使之女_MamonoV01": {
+      "files": 59,
+      "mb": 136.4
+    },
+    "04_动态壁纸与Live2D/Antigravity主题皮肤": {
+      "files": 31,
+      "mb": 7.42
+    },
+    "04_动态壁纸与Live2D/Live2D模型工程": {
+      "files": 658,
+      "mb": 107.34
+    },
+    "04_动态壁纸与Live2D/WebGL2_已完成可复现工程": {
+      "files": 1022,
+      "mb": 727.1
+    },
+    "04_动态壁纸与Live2D/待制作分层素材库": {
+      "files": 1457,
+      "mb": 790.44
+    },
+    "05_提示词与设定/Gemini告别曲_世界观与分镜": {
+      "files": 5,
+      "mb": 0.03
+    },
+    "05_提示词与设定/Snowthaw系列_项目总览文档": {
+      "files": 1,
+      "mb": 0.0
+    },
+    "05_提示词与设定/动态壁纸批量拆层提示词": {
+      "files": 31,
+      "mb": 0.21
+    },
+    "05_提示词与设定/猫和老鼠_Q版管线与规范": {
+      "files": 2,
+      "mb": 0.01
+    },
+    "05_提示词与设定/视觉小说批量出图提示词_魔物使之女": {
+      "files": 10,
+      "mb": 0.54
+    },
+    "06_工作流Skills/VN_Agent_Studio": {
+      "files": 161,
+      "mb": 0.66
+    },
+    "06_工作流Skills/anime-25d-wallpaper": {
+      "files": 8,
+      "mb": 0.11
+    },
+    "README.md": {
+      "files": 1,
+      "mb": 0.01
+    }
+  },
+  "releases": [
+    {
+      "tag": "v1.0-characters",
+      "title": "角色立绘与差分资产包",
+      "assets": [
+        {
+          "file": "01_sprites_mamono_v01_main.zip",
+          "desc": "《魔物使之女》正式立绘 + 对话差分组件",
+          "source_file_count": 891,
+          "raw_mb": 217.39,
+          "zip_mb": 217.65,
+          "sha256": "57c111b6939606a87636865449c21367686e042073aad5fa3a9270ee190abd4d"
+        },
+        {
+          "file": "01_sprites_mamono_v01_npc_monsters.zip",
+          "desc": "《魔物使之女》清洗后 NPC 与魔物立绘（49 张）",
+          "source_file_count": 49,
+          "raw_mb": 58.46,
+          "zip_mb": 58.48,
+          "sha256": "67cba1bca617529a7a69140d208cea910814d9fea236c96cf782f39ec67f6c32"
+        },
+        {
+          "file": "01_sprites_snowthaw02_endwitch.zip",
+          "desc": "《终焉魔女的幸福》角色立绘与 NPC/魔物",
+          "source_file_count": 88,
+          "raw_mb": 114.5,
+          "zip_mb": 114.52,
+          "sha256": "82a382e15e58ddcbbd6aedeb02cbc33b5d6f83d19d6af0803d9966b133cd5d08"
+        },
+        {
+          "file": "01_sprites_short_vn_1439_glitch.zip",
+          "desc": "《廉洁微电影》与《噪点审查官》角色立绘/头像",
+          "source_file_count": 47,
+          "raw_mb": 41.03,
+          "zip_mb": 41.04,
+          "sha256": "e91d369fc517ebd4be7c9a7a1914393096ce9993bf8d9852a3dd2e1435c2fc21"
+        },
+        {
+          "file": "01_sprites_tom_jerry_16_ai_chibi.zip",
+          "desc": "猫和老鼠 × 16 位 AI 模型娘 Q 版选手精灵（含五选手全动作）",
+          "source_file_count": 596,
+          "raw_mb": 292.08,
+          "zip_mb": 292.21,
+          "sha256": "b79a089806dcbb42c184236a4031616766ce770c60a7d29b97925531447129cc"
+        },
+        {
+          "file": "01_sprites_gemini_hallucination_pv.zip",
+          "desc": "《Gemini 认为你出现了幻觉》PV 高清透明立绘（32 张）",
+          "source_file_count": 34,
+          "raw_mb": 187.28,
+          "zip_mb": 187.29,
+          "sha256": "80907a15a538dd521f2908ba9a7bbd0a5f07a6ecade40b3c759c5cc614011609"
+        },
+        {
+          "file": "01_sprites_gemini_family_and_farewell.zip",
+          "desc": "Gemini 五姐妹/其他 AI 头像与 Q 版 + 告别曲立绘与客串",
+          "source_file_count": 74,
+          "raw_mb": 167.9,
+          "zip_mb": 167.92,
+          "sha256": "1caceaa848d72190776c2cf098828bad11d9e6e79a189f3bee41ab2493216d4d"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0-backgrounds",
+      "title": "游戏背景 BG 与场景道具包",
+      "assets": [
+        {
+          "file": "02_bg_mamono_v01.zip",
+          "desc": "《魔物使之女》正式背景 BG 与地图",
+          "source_file_count": 75,
+          "raw_mb": 212.69,
+          "zip_mb": 212.7,
+          "sha256": "cdabcf26cb95028d8143e8bf01894996da9f0b45d58ca2ae3eba107f6b1d6170"
+        },
+        {
+          "file": "02_bg_snowthaw02_endwitch.zip",
+          "desc": "《终焉魔女的幸福》全量背景 BG（180 张）",
+          "source_file_count": 180,
+          "raw_mb": 420.08,
+          "zip_mb": 420.12,
+          "sha256": "4a840740e9359c255be960e83a0dc6c9845508404bf3717f7c3849c09ca85553"
+        },
+        {
+          "file": "02_bg_short_vn_and_farewell.zip",
+          "desc": "廉洁微电影 / 噪点审查官 / 告别曲场景与道具",
+          "source_file_count": 47,
+          "raw_mb": 60.04,
+          "zip_mb": 60.05,
+          "sha256": "f3aecdb36e30c1e2782b8fbd58f8ecc21c6b8917a4d64a25ffc0d9fcdfc0a884"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0-cg-illustrations",
+      "title": "游戏 CG、主视觉与插画包",
+      "assets": [
+        {
+          "file": "03_cg_mamono_v01.zip",
+          "desc": "《魔物使之女》剧情 CG 与过场图",
+          "source_file_count": 59,
+          "raw_mb": 136.4,
+          "zip_mb": 136.42,
+          "sha256": "42b441176e6248eff39308a6370fd9109e5da82b4d11bab5388ccf760b83800b"
+        },
+        {
+          "file": "03_cg_snowthaw02_and_short_vn.zip",
+          "desc": "《终焉魔女的幸福》/ 廉洁微电影 / 噪点审查官 CG",
+          "source_file_count": 78,
+          "raw_mb": 102.72,
+          "zip_mb": 102.74,
+          "sha256": "9c034d94de448c3f0332d14f103ee715df64f45b5408a826e8e8ec8b58918558"
+        },
+        {
+          "file": "03_cg_farewell_mv_keyart.zip",
+          "desc": "Gemini 3.8 Flash 告别曲封面、精选 CG 与关键帧主视觉",
+          "source_file_count": 227,
+          "raw_mb": 391.84,
+          "zip_mb": 391.87,
+          "sha256": "8708a9cbd77d7e5bab765693370ad41d3a41b6311f67d9b95919b363810602f2"
+        },
+        {
+          "file": "03_cg_wallpaper_masters_and_comics.zip",
+          "desc": "动态壁纸原画母版 + AI 社区漫画与 GIF",
+          "source_file_count": 17,
+          "raw_mb": 33.81,
+          "zip_mb": 33.82,
+          "sha256": "4312dfa7c552f296c9ea702af1ddc4b0b3d69bfed8aa98e1908170e37e95340d"
+        }
+      ]
+    },
+    {
+      "tag": "v1.0-wallpapers-live2d",
+      "title": "动态壁纸成品工程、分层素材库与 Live2D 模型包",
+      "assets": [
+        {
+          "file": "04_wallpaper_solstice_dual_vol1_vol2.zip",
+          "desc": "冬至双卷（solstice_showcase + solstice_train）完整工程与录像",
+          "source_file_count": 261,
+          "raw_mb": 185.14,
+          "zip_mb": 184.69,
+          "sha256": "30d49d694d5ba623cf3f93468de1992b9099f711d1f262daa1c33cb849b1cafc"
+        },
+        {
+          "file": "04_wallpaper_xugou_dual_form_v1_v2.zip",
+          "desc": "虚构双形态 v1/v2（xugou_dual_form + xugou_reverie_dual_form）完整工程",
+          "source_file_count": 190,
+          "raw_mb": 138.58,
+          "zip_mb": 138.3,
+          "sha256": "7e8860790ea5360933f77f2248a100ffda9cf05e35e36946f6ff129286d186e8"
+        },
+        {
+          "file": "04_wallpaper_mamono_and_blessing.zip",
+          "desc": "魔女与祝福系列 4 套 WebGL2 壁纸（a01/ch01_02/ch02_04/ch02_11）",
+          "source_file_count": 230,
+          "raw_mb": 138.49,
+          "zip_mb": 138.32,
+          "sha256": "efb2a80f1679c518dc14383aac7f56a147601230b941090f3183ac89a983114a"
+        },
+        {
+          "file": "04_wallpaper_snowthaw02_and_glitch.zip",
+          "desc": "终焉魔女与故障少女 6 套 WebGL2 壁纸工程",
+          "source_file_count": 341,
+          "raw_mb": 264.89,
+          "zip_mb": 264.64,
+          "sha256": "d96228ff97a6e8114111cef57ea1a439e3cf47a6dd136f27549eb0acf82970fb"
+        },
+        {
+          "file": "04_rawlayers_mamono_38_scenes.zip",
+          "desc": "《魔女与星骸之猫》38 组待制作拆层素材库",
+          "source_file_count": 962,
+          "raw_mb": 377.78,
+          "zip_mb": 377.87,
+          "sha256": "36d062e578d0698d7edafcdd49aa528e246401de4b6158c79620a000b5b68c7d"
+        },
+        {
+          "file": "04_rawlayers_snowthaw02_27_scenes.zip",
+          "desc": "《终焉魔女的幸福》27 组待制作拆层素材库",
+          "source_file_count": 495,
+          "raw_mb": 412.66,
+          "zip_mb": 412.72,
+          "sha256": "e6fc20d43e01a18475c0a540dc95a32d2f3e9b41fba38823a21b75eaa4043b94"
+        },
+        {
+          "file": "04_live2d_snowthaw02_and_themes.zip",
+          "desc": "《终焉魔女的幸福》Live2D Cubism 模型工程 + Antigravity 主题皮肤",
+          "source_file_count": 688,
+          "raw_mb": 114.76,
+          "zip_mb": 107.14,
+          "sha256": "4feff830f65a87db98a45bac7e5e4ab3803b69613fa03bbd481890f006807e19"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vn-agent-studio.local/schemas/image_batch_job.schema.json",
+  "title": "Image Batch Generation Manifest",
+  "type": "object",
+  "required": ["schema_version", "project_id", "style_preset", "jobs"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0.0" },
+    "project_id": { "type": "string" },
+    "style_preset": { "type": "string" },
+    "api_mode": { "type": "string", "enum": ["responses", "images"] },
+    "main_model": { "type": "string" },
+    "image_model": { "type": "string" },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["job_id", "kind", "slot", "group_key", "shared_spec", "scene_prompt", "size", "background", "quality", "output_path"],
+        "properties": {
+          "job_id": { "type": "string" },
+          "kind": { "type": "string", "enum": ["sprite", "bg", "cg"] },
+          "slot": { "type": "string" },
+          "variant_mode": { "type": "string", "enum": ["default", "structured_a", "natural_b", "in_place_variant"] },
+          "group_key": { "type": "string" },
+          "shared_spec": { "type": "string" },
+          "scene_prompt": { "type": "string" },
+          "size": { "type": "string" },
+          "background": { "type": "string", "enum": ["auto", "opaque", "transparent"] },
+          "quality": { "type": "string", "enum": ["low", "medium", "high", "auto"] },
+          "complexity": { "type": "string", "enum": ["auto", "low", "medium", "high"] },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["path", "category"],
+              "properties": {
+                "path": { "type": "string" },
+                "category": { "type": "string", "enum": ["角色母图", "人物画风参考", "背景画风参考", "空背景BG", "其他参考图"] }
+              }
+            }
+          },
+          "chain_from": { "type": ["string", "null"] },
+          "output_path": { "type": "string" },
+          "review_cn_path": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

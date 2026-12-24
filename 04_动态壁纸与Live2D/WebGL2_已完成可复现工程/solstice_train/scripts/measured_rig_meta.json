@@ -1,0 +1,363 @@
+{
+  "align": {
+    "scale": 1.0,
+    "rotRad": 0.0,
+    "rotDeg": 0.0,
+    "dxA1ToA2": 1.08,
+    "dyA1ToA2": 2.4,
+    "a1Center": [
+      958.38,
+      300.34
+    ],
+    "a2Center": [
+      959.46,
+      302.74
+    ]
+  },
+  "a1Eyes": {
+    "eyeMid": [
+      958.38,
+      300.34
+    ],
+    "thetaRad": -0.39816,
+    "thetaDeg": -22.81,
+    "eyeTangent": [
+      0.92178,
+      -0.38772
+    ],
+    "eyeNormal": [
+      0.38772,
+      0.92178
+    ],
+    "roiHalfW": 112.38,
+    "roiHalfH": 40.66,
+    "lidN0": -28.34,
+    "lidN1": -12.34,
+    "lidN2": 20.66,
+    "lidN3": 36.66,
+    "shift1Px": 5.0,
+    "shift2Px": 17.49,
+    "eyes": [
+      {
+        "side": "left",
+        "irisCenter": [
+          905.73,
+          322.48
+        ],
+        "d1": 0.89,
+        "d2": 17.84,
+        "maskPx": 1218,
+        "horizMaskBox": [
+          870,
+          292,
+          922,
+          319
+        ]
+      },
+      {
+        "side": "right",
+        "irisCenter": [
+          1011.03,
+          278.19
+        ],
+        "d1": 2.16,
+        "d2": 17.15,
+        "maskPx": 1207,
+        "horizMaskBox": [
+          992,
+          292,
+          1044,
+          319
+        ]
+      }
+    ]
+  },
+  "a2Eyes": {
+    "eyeMid": [
+      957.05,
+      300.52
+    ],
+    "thetaRad": -0.39938,
+    "thetaDeg": -22.88,
+    "eyeTangent": [
+      0.9213,
+      -0.38884
+    ],
+    "eyeNormal": [
+      0.38884,
+      0.9213
+    ],
+    "roiHalfW": 113.95,
+    "roiHalfH": 40.48,
+    "lidN0": -24.52,
+    "lidN1": -8.52,
+    "lidN2": 20.48,
+    "lidN3": 36.48,
+    "shift1Px": 5.0,
+    "shift2Px": 15.42,
+    "eyes": [
+      {
+        "side": "left",
+        "irisCenter": [
+          900.73,
+          324.29
+        ],
+        "d1": -10.4,
+        "d2": 17.4,
+        "maskPx": 831,
+        "horizMaskBox": [
+          876,
+          298,
+          922,
+          319
+        ]
+      },
+      {
+        "side": "right",
+        "irisCenter": [
+          1013.37,
+          276.76
+        ],
+        "d1": -5.07,
+        "d2": 13.45,
+        "maskPx": 900,
+        "horizMaskBox": [
+          992,
+          296,
+          1047,
+          319
+        ]
+      }
+    ]
+  },
+  "bboxes": {
+    "a1_03_bg_cabin.png": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "a1_04_handstraps.png": [
+      1314,
+      0,
+      1672,
+      258
+    ],
+    "a1_05_sill_lily_umbrella.png": [
+      486,
+      450,
+      1657,
+      941
+    ],
+    "a1_06_tail_back.png": [
+      1193,
+      762,
+      1672,
+      941
+    ],
+    "a1_07_hair_back.png": [
+      518,
+      55,
+      1556,
+      941
+    ],
+    "a1_08_body_torso.png": [
+      611,
+      299,
+      1357,
+      941
+    ],
+    "a1_11_cat_ears_ahoge.png": [
+      656,
+      0,
+      1164,
+      243
+    ],
+    "a1_12_head_open.png": [
+      806,
+      95,
+      1097,
+      420
+    ],
+    "a1_09_arm_hand_chin.png": [
+      784,
+      339,
+      1056,
+      827
+    ],
+    "a1_17_hair_side_left.png": [
+      517,
+      94,
+      941,
+      941
+    ],
+    "a1_18_hair_side_right.png": [
+      890,
+      73,
+      1524,
+      805
+    ],
+    "a1_19_hair_bangs.png": [
+      769,
+      57,
+      1116,
+      402
+    ],
+    "a1_20_hairpin_star.png": [
+      750,
+      95,
+      1119,
+      350
+    ],
+    "a1_13_head_sclera.png": [
+      806,
+      95,
+      1097,
+      420
+    ],
+    "a1_14_eyes_iris.png": [
+      877,
+      249,
+      1040,
+      352
+    ],
+    "a1_15_head_blink_half.png": [
+      806,
+      95,
+      1097,
+      420
+    ],
+    "a1_16_head_blink_closed.png": [
+      806,
+      95,
+      1097,
+      420
+    ],
+    "a2_03_bg_cabin.png": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "a2_05_lycoris_canopy.png": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "a2_04_handstraps.png": [
+      1327,
+      0,
+      1650,
+      159
+    ],
+    "a2_06_tail_back.png": [
+      1245,
+      768,
+      1672,
+      941
+    ],
+    "a2_10_halo_crimson.png": [
+      849,
+      0,
+      1217,
+      195
+    ],
+    "a2_07_hair_back.png": [
+      520,
+      61,
+      1586,
+      941
+    ],
+    "a2_08_body_torso.png": [
+      556,
+      314,
+      1450,
+      941
+    ],
+    "a2_12_cat_ears_ahoge.png": [
+      676,
+      0,
+      1164,
+      263
+    ],
+    "a2_13_head_open.png": [
+      804,
+      85,
+      1077,
+      419
+    ],
+    "a2_09_arm_hand_chin.png": [
+      558,
+      355,
+      1068,
+      941
+    ],
+    "a2_19_hair_side_left.png": [
+      619,
+      95,
+      933,
+      703
+    ],
+    "a2_20_hair_side_right.png": [
+      892,
+      75,
+      1160,
+      750
+    ],
+    "a2_21_hair_bangs.png": [
+      773,
+      61,
+      1118,
+      403
+    ],
+    "a2_22_hairpin_star.png": [
+      755,
+      100,
+      1143,
+      383
+    ],
+    "a2_14_head_sclera.png": [
+      804,
+      85,
+      1077,
+      419
+    ],
+    "a2_15_eyes_iris.png": [
+      865,
+      243,
+      1051,
+      359
+    ],
+    "a2_16_head_blink_half.png": [
+      804,
+      85,
+      1077,
+      419
+    ],
+    "a2_17_head_blink_closed.png": [
+      804,
+      85,
+      1077,
+      419
+    ],
+    "a2_18_head_vulnerable.png": [
+      804,
+      85,
+      1077,
+      419
+    ],
+    "a1_sill_lily": [
+      482,
+      446,
+      684,
+      807
+    ],
+    "a1_umbrella": [
+      1499,
+      451,
+      1661,
+      941
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "contentrating": "Everyone",
+  "description": "《冬至双卷·卷一》V2 旗舰级双形态 2.5D 动态壁纸：「16:30 茜雪终电 ↔ 23:59 沉渊无站」。2026-12-22 冬至，融合点车票三段下坠与失重浮空场、四角单应性透视硬券活字印墨、冷窗实时擦雾与重凝、手绘雾字「いかないで」、连续抚耳浅笑与深里态泪光独白、全场景同步冷暖光影与周期踏切红光扫边、单调相位吊环物理、湿镜水膜护脸窥镜、右上安全区自动隐身复古铭牌控制胶囊，以及克制离线 Web Audio 声景与极轻系统音频响应。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "audio_ambient_vol": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 112,
+        "text": "环境音音量 % (Ambient Volume)",
+        "type": "slider",
+        "value": 25
+      },
+      "audio_enabled": {
+        "order": 111,
+        "text": "离线环境音与交互音效 (Web Audio)",
+        "type": "bool",
+        "value": true
+      },
+      "audio_sfx_vol": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 113,
+        "text": "交互音效音量 % (SFX Volume)",
+        "type": "slider",
+        "value": 30
+      },
+      "blink_on_switch": {
+        "order": 103,
+        "text": "过渡时慢眨眼桥接 (Blink Bridge)",
+        "type": "bool",
+        "value": true
+      },
+      "cycle_interval": {
+        "fraction": false,
+        "max": 45,
+        "min": 8,
+        "order": 101,
+        "text": "潮汐模式停留秒数 (Cycle Interval)",
+        "type": "slider",
+        "value": 18
+      },
+      "easter_eggs": {
+        "order": 105,
+        "text": "叙事彩蛋与雾痕独白 (Story Eggs & Mist)",
+        "type": "bool",
+        "value": true
+      },
+      "fpslimit": {
+        "index": 1,
+        "options": [
+          { "label": "30 FPS (Eco)", "value": "30" },
+          { "label": "60 FPS (Smooth)", "value": "60" }
+        ],
+        "order": 120,
+        "text": "Frame Rate Limit",
+        "type": "combo",
+        "value": "60"
+      },
+      "idle_drift": {
+        "order": 106,
+        "text": "边缘冷落温和漂移 (Gentle Neglect Drift)",
+        "type": "bool",
+        "value": true
+      },
+      "lighting": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 109,
+        "text": "夕阳体积光与踏切红晕 (Lighting)",
+        "type": "slider",
+        "value": 100
+      },
+      "media_whisper": {
+        "order": 115,
+        "text": "当前曲目极淡显影 (Media Title Whisper)",
+        "type": "bool",
+        "value": false
+      },
+      "morph_speed": {
+        "fraction": false,
+        "max": 200,
+        "min": 50,
+        "order": 102,
+        "text": "重力展开速度 % (Gravity Speed)",
+        "type": "slider",
+        "value": 100
+      },
+      "parallax": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 107,
+        "text": "视差与视线追踪 (Parallax & Gaze)",
+        "type": "slider",
+        "value": 100
+      },
+      "particles": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 110,
+        "text": "冬雪与彼岸花瓣粒子 (Particles)",
+        "type": "slider",
+        "value": 100
+      },
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "挽留叙事 · 点车票三段下坠 (Ritual)", "value": "0" },
+          { "label": "16:30 永远的茜雪黄昏 (Lock A1)", "value": "1" },
+          { "label": "23:59 沉渊无站日食海 (Lock A2)", "value": "2" },
+          { "label": "冬至潮汐 · 自动轮换 (Auto Tide)", "value": "3" },
+          { "label": "湿镜窥界 (Wet-Glass Portal Lens)", "value": "4" }
+        ],
+        "order": 100,
+        "text": "预设模式 (Preset)",
+        "type": "combo",
+        "value": "0"
+      },
+      "realtime_hijack": {
+        "order": 116,
+        "text": "现实时间同步 / 23:59 彩蛋 (Realtime Egg)",
+        "type": "bool",
+        "value": false
+      },
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.62 0.24 0.34"
+      },
+      "show_hud": {
+        "order": 104,
+        "text": "常驻右上时刻铭牌栏 (Always Show Capsule)",
+        "type": "bool",
+        "value": false
+      },
+      "sys_audio_react": {
+        "fraction": false,
+        "max": 100,
+        "min": 0,
+        "order": 114,
+        "text": "系统音频极轻光影响应 % (Audio React)",
+        "type": "slider",
+        "value": 35
+      },
+      "wind": {
+        "fraction": false,
+        "max": 150,
+        "min": 0,
+        "order": 108,
+        "text": "发丝花蔓与吊环物理 (Wind & Physics)",
+        "type": "slider",
+        "value": 100
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "2.5D", "Interactive", "Dual Form", "Train"],
+  "title": "冬至双卷·卷一｜23:59 雪国末班车",
+  "type": "web",
+  "version": 2
+}

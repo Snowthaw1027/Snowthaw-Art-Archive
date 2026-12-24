@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vn-agent-studio"
+version = "0.1.0"
+description = "Semi-automated Japanese light novel to Ren'Py visual novel AI agent workflow"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+    "beautifulsoup4>=4.12",
+    "requests>=2.31",
+]
+
+[project.scripts]
+vn-studio = "vn_studio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vn_studio*"]

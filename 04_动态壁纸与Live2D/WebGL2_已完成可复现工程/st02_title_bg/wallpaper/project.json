@@ -1,0 +1,33 @@
+{
+  "contentrating": "Everyone",
+  "description": "《终焉魔女的幸福》— 全作主视觉（罗泽莉卡 & 格蕾丝）。双女主牵手锚定联动呼吸与错峰眨眼、独立裙摆与披风长发物理、离屏 FBO 实时星夜水镜倒影与双八度涟漪、世界树圣辉共振与携手浅笑互动。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "星夜启程 (默认)", "value": "0" },
+          { "label": "世界树圣辉 (共鸣)", "value": "1" },
+          { "label": "静谧水镜 (安宁倒影)", "value": "2" }
+        ],
+        "order": 1,
+        "text": "氛围预设 (快捷键 1/2/3)",
+        "type": "combo",
+        "value": "0"
+      },
+      "parallax": { "fraction": false, "index": 1, "max": 150, "min": 0, "order": 2, "text": "2.5D 视差强度", "type": "slider", "value": 100 },
+      "wind": { "fraction": false, "index": 2, "max": 160, "min": 0, "order": 3, "text": "夜风披风与发丝强度", "type": "slider", "value": 100 },
+      "lighting": { "fraction": false, "index": 3, "max": 150, "min": 0, "order": 4, "text": "世界树与水面星芒", "type": "slider", "value": 100 },
+      "fx_density": { "fraction": false, "index": 4, "max": 160, "min": 0, "order": 5, "text": "发光花瓣与星尘密度", "type": "slider", "value": 100 },
+      "auto_perform": { "index": 5, "order": 6, "text": "自动携手相视演出", "type": "bool", "value": true },
+      "fpslimit": { "fraction": false, "index": 6, "max": 60, "min": 0, "order": 7, "text": "帧率上限 (0=无限制)", "type": "slider", "value": 60 },
+      "schemecolor": { "order": 8, "text": "ui_browse_properties_scheme_color", "type": "color", "value": "0.78 0.72 0.96" }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "Fantasy", "Dual", "Interactive"],
+  "title": "终焉魔女的幸福 — 标题主视觉 (罗泽莉卡 & 格蕾丝)",
+  "type": "web",
+  "version": 1
+}

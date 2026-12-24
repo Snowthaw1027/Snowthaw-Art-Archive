@@ -1,0 +1,53 @@
+preset_id: "custom_style_template"
+display_name: "自定义画风模板（由 Style DNA Extractor 填充）"
+version: "1.0.0"
+source_reference_images: []
+
+sprite:
+  size: "1024x1536"
+  background: "transparent"
+  quality: "high"
+  positive_dna: "请描述参考图的线稿粗细、上色技法、阴影硬度、瞳孔高光与色板倾向。"
+  negative_dna: "请列出需要排除的画风漂移要素、文字水印与多余肢体。"
+  master_lock_rule: "先锁定全身正面基准母图，再以此衍生所有差分。"
+  unlock_pose_rule: "锁死脸型、发型与服装款式，解放身体朝向与站姿。"
+  prop_gravity_rule: "所有武器与道具必须符合手握或地面支撑物理逻辑。"
+  templates:
+    structured_a: "【画风】{positive_dna} 【负面】{negative_dna} 【锁脸与人设·解放站姿】{unlock_pose_rule} 【当前差分与动态】{pose_and_expression}"
+    natural_b: "请保持参考图画风（{positive_dna}），锁死【图1母图】角色特征并表现：{pose_and_expression}。避免：{negative_dna}。"
+
+background:
+  size: "1536x864"
+  background: "opaque"
+  quality: "high"
+  max_per_group: 10
+  positive_dna: "请描述背景原画的笔触、透视、色温冷暖、空气雾与留位要求。"
+  negative_dna: "严禁出现任何人物、动物、魔物或文字。"
+  variant_lock_template: "【锁死几何】沿用 {parent_id} 全部结构与画风；【时段/状态变更】{time_and_mood_delta}；【负面】{negative_dna}"
+  theme_groups:
+    - "exterior_day"
+    - "exterior_night"
+    - "interior_main"
+    - "special"
+
+cg:
+  size: "1536x864"
+  background: "opaque"
+  quality: "high"
+  positive_dna: "请描述事件CG的统一光线、人物与背景融合方式及氛围特征。"
+  negative_dna: "不要文字、水印、UI边框、额外路人或多余肢体。"
+  ref_isolation_rules:
+    forbid_categories_with_character_master:
+      - "背景画风参考"
+      - "人物画风参考"
+    rationale: "避免角色与无关场景/陌生人物画风图混传导致串台。"
+  templates:
+    structured_a: "【统一画风】{positive_dna} 【统一负面】{negative_dna} 【参考图严格对齐】{ref_alignment} 【CG画面内容】{scene_description}"
+
+high_risk_words:
+  - word: "吐魂"
+    reason: "容易额外多画小幽灵"
+    replacement: "虚脱无力的神情"
+  - word: "双脚并拢"
+    reason: "容易锁死站桩姿态"
+    replacement: "自然错步站立"

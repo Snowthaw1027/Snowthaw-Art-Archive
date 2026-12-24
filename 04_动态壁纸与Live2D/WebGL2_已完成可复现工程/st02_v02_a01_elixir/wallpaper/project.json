@@ -1,0 +1,89 @@
+{
+  "contentrating": "Everyone",
+  "description": "《终焉魔女的幸福》— 传说中的灵药（苏珊娜）。从容狡黠的幕后大姐姐与午后炼金花房：5层倾斜光学流慢眨眼与视线追踪、坏笑/轻眨/愉悦微表情、粉晶万灵药圆球辉光交互、三向前景景深框与丁达尔暖光。",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "preset": {
+        "index": 0,
+        "options": [
+          { "label": "午后花房 (默认)", "value": "0" },
+          { "label": "秘药筹谋 (暧昧灵光)", "value": "1" },
+          { "label": "穿堂花风 (飘逸微风)", "value": "2" }
+        ],
+        "order": 1,
+        "text": "氛围预设 (快捷键 1/2/3)",
+        "type": "combo",
+        "value": "0"
+      },
+      "parallax": {
+        "fraction": false,
+        "index": 1,
+        "max": 150,
+        "min": 0,
+        "order": 2,
+        "text": "2.5D 视差强度",
+        "type": "slider",
+        "value": 100
+      },
+      "wind": {
+        "fraction": false,
+        "index": 2,
+        "max": 160,
+        "min": 0,
+        "order": 3,
+        "text": "微风与发丝强度",
+        "type": "slider",
+        "value": 100
+      },
+      "lighting": {
+        "fraction": false,
+        "index": 3,
+        "max": 150,
+        "min": 0,
+        "order": 4,
+        "text": "温室光影与灵药辉光",
+        "type": "slider",
+        "value": 100
+      },
+      "fx_density": {
+        "fraction": false,
+        "index": 4,
+        "max": 160,
+        "min": 0,
+        "order": 5,
+        "text": "花瓣与金尘密度",
+        "type": "slider",
+        "value": 100
+      },
+      "auto_perform": {
+        "index": 5,
+        "order": 6,
+        "text": "自动微表情演出",
+        "type": "bool",
+        "value": true
+      },
+      "fpslimit": {
+        "fraction": false,
+        "index": 6,
+        "max": 60,
+        "min": 0,
+        "order": 7,
+        "text": "帧率上限 (0=无限制)",
+        "type": "slider",
+        "value": 60
+      },
+      "schemecolor": {
+        "order": 8,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.84 0.72 0.76"
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "tags": ["Anime", "Fantasy", "Relaxing", "Interactive"],
+  "title": "终焉魔女的幸福 — 传说中的灵药 (苏珊娜)",
+  "type": "web",
+  "version": 1
+}
