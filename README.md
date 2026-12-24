@@ -4,7 +4,7 @@
 
 本项目是一个公开归档库，集中整理了多款二次元视觉小说项目、Q 版同人企划、**14 套可直接导入 Steam Wallpaper Engine 的 WebGL2 2.5D 动态壁纸工程**、Live2D 模型工程、批量出图终版提示词以及两套可复用 AI 工作流 Skills。
 
-- **零成本、零 LFS 架构**：Git 主仓仅提交轻量文本、代码、提示词、壁纸工程源码以及下方 **12 张总览图**（全部走普通 Git，确保 GitHub 首页直出渲染且不消耗 LFS 流量）；全部大体积二进制资产（合计 **4,060.49 MB / 21 个独立 ZIP 分包**）按模块拆分托管在 **4 个 GitHub Releases** 下，按需单包下载即可。
+- **零成本、零 LFS 架构**：Git 主仓仅提交轻量文本、代码、提示词、壁纸工程源码以及下方 **12 张总览图**（全部走普通 Git，确保 GitHub 首页直出渲染且不消耗 LFS 流量）；全部大体积二进制资产（合计 **3,873.22 MB / 20 个独立 ZIP 分包**）按模块拆分托管在 **4 个 GitHub Releases** 下，按需单包下载即可。
 - **核心亮点**：
   - 完整沉淀《终焉魔女的幸福》《魔物使之女》《廉洁微电影》《噪点审查官》、猫和老鼠 × 16 位 AI 模型娘 Q 版、Gemini 拟人企划与告别曲等美术资产；
   - 收录 `anime-25d-wallpaper` **v2.1 防多层头发重影升级版**（BBox 自适应去重、浅底内部针孔修补、`crownLock` 刚性发冠锁与下移压力测试条）及实测诊断报告；
@@ -67,7 +67,6 @@
 | `01_sprites_snowthaw02_endwitch.zip` | 88 | 114.52 | 《终焉魔女的幸福》角色立绘与 NPC/魔物 | [下载](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/download/v1.0-characters/01_sprites_snowthaw02_endwitch.zip) |
 | `01_sprites_short_vn_1439_glitch.zip` | 47 | 41.04 | 《廉洁微电影》与《噪点审查官》角色立绘/头像 | [下载](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/download/v1.0-characters/01_sprites_short_vn_1439_glitch.zip) |
 | `01_sprites_tom_jerry_16_ai_chibi.zip` | 596 | 292.21 | 猫和老鼠 × 16 位 AI 模型娘 Q 版选手精灵（含五选手全动作） | [下载](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/download/v1.0-characters/01_sprites_tom_jerry_16_ai_chibi.zip) |
-| `01_sprites_gemini_hallucination_pv.zip` | 34 | 187.29 | 《Gemini 认为你出现了幻觉》PV 高清透明立绘（32 张） | [下载](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/download/v1.0-characters/01_sprites_gemini_hallucination_pv.zip) |
 | `01_sprites_gemini_family_and_farewell.zip` | 74 | 167.92 | Gemini 五姐妹/其他 AI 头像与 Q 版 + 告别曲立绘与客串 | [下载](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/download/v1.0-characters/01_sprites_gemini_family_and_farewell.zip) |
 
 ### 2. [`v1.0-backgrounds`](https://github.com/Snowthaw1027/Snowthaw-Art-Archive/releases/tag/v1.0-backgrounds) — 游戏背景 BG 与场景道具包
@@ -106,7 +105,7 @@
 ```text
 Snowthaw-Art-Archive/
 ├── 00_全览图与索引/                          # [Git] 12 张普通 Git 总览图、ASSET_CATALOG.csv、整理说明与生成脚本
-├── 01_角色立绘与差分/                        # [Release v1.0-characters] 各视觉小说立绘、猫鼠16位AI Q版、幻觉PV高清立绘
+├── 01_角色立绘与差分/                        # [Release v1.0-characters] 各视觉小说立绘、猫鼠16位AI Q版、Gemini与AI拟人企划
 ├── 02_游戏BG/                               # [Release v1.0-backgrounds] 各项目场景背景与道具
 ├── 03_游戏CG与插画/                          # [Release v1.0-cg-illustrations] 剧情 CG、壁纸母版、告别曲主视觉与社区漫画
 ├── 04_动态壁纸与Live2D/
@@ -151,5 +150,4 @@ python -X utf8 "06_工作流Skills/anime-25d-wallpaper/scripts/qc_and_bleed.py" 
 ## 版权与署名说明
 
 - 本仓库包含大量基于 AI 辅助生成、重绘与程序合成的视觉素材及工程代码，仅供学习、研究与个人创作参考；**请勿用于未经授权的商业用途**。
-- 《Gemini 认为你出现了幻觉》PV 立绘素材包基于公开二创企划（Music：风霜秋雨；人设参考：ZipZipPipe）以 AI 重绘生成，**不包含**原作者人设原图或歌曲音频；各文件具体来源说明请见对应 ZIP 内 `说明.md`。
-- 本仓库已主动排除原作轻小说商业插画扫描件、历史废案、签名密钥与个人隐私资料。
+- 本仓库已主动排除原作轻小说商业插画扫描件、历史废案、画风参考素材、签名密钥与个人隐私资料。

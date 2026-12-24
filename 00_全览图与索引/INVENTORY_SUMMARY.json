@@ -1,10 +1,10 @@
 {
   "generated_at": "2026-12-24T23:20:46",
   "repo_name": "Snowthaw-Art-Archive",
-  "total_files": 5868,
-  "total_mb": 4099.57,
-  "total_release_zips": 21,
-  "total_release_zip_mb": 4060.49,
+  "total_files": 5834,
+  "total_mb": 3911.43,
+  "total_release_zips": 20,
+  "total_release_zip_mb": 3873.22,
   "by_category": {
     ".gitattributes": {
       "files": 1,
@@ -16,11 +16,11 @@
     },
     "00_全览图与索引": {
       "files": 17,
-      "mb": 29.47
+      "mb": 28.61
     },
     "01_角色立绘与差分": {
-      "files": 1779,
-      "mb": 1078.64
+      "files": 1745,
+      "mb": 891.36
     },
     "02_游戏BG": {
       "files": 302,
@@ -70,7 +70,7 @@
     },
     "00_全览图与索引/04_总览_角色立绘_Gemini与AI拟人企划.jpg": {
       "files": 1,
-      "mb": 2.07
+      "mb": 1.27
     },
     "00_全览图与索引/05_总览_游戏BG_魔物使之女.jpg": {
       "files": 1,
@@ -125,8 +125,8 @@
       "mb": 0.01
     },
     "01_角色立绘与差分/Gemini与AI拟人企划": {
-      "files": 108,
-      "mb": 355.18
+      "files": 74,
+      "mb": 167.9
     },
     "01_角色立绘与差分/噪点审查官_GlitchInspector": {
       "files": 35,
@@ -289,14 +289,6 @@
           "raw_mb": 292.08,
           "zip_mb": 292.21,
           "sha256": "b79a089806dcbb42c184236a4031616766ce770c60a7d29b97925531447129cc"
-        },
-        {
-          "file": "01_sprites_gemini_hallucination_pv.zip",
-          "desc": "《Gemini 认为你出现了幻觉》PV 高清透明立绘（32 张）",
-          "source_file_count": 34,
-          "raw_mb": 187.28,
-          "zip_mb": 187.29,
-          "sha256": "80907a15a538dd521f2908ba9a7bbd0a5f07a6ecade40b3c759c5cc614011609"
         },
         {
           "file": "01_sprites_gemini_family_and_farewell.zip",

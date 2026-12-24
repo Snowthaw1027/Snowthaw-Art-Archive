@@ -221,8 +221,7 @@ def build_all_sheets() -> None:
     # 4. 04_总览_角色立绘_Gemini与AI拟人企划.jpg
     ai_root = REPO / "01_角色立绘与差分" / "Gemini与AI拟人企划"
     ai_items = (
-        [(p, f"幻觉PV/{p.parent.name}/{p.stem}") for p in list_imgs(ai_root / "用户出现幻觉PV立绘") if p.name != "总览.jpg"]
-        + [(p, f"五姐妹/{p.stem}") for p in list_imgs(ai_root / "模型娘头像与Q版" / "Gemini五姐妹")]
+        [(p, f"五姐妹/{p.stem}") for p in list_imgs(ai_root / "模型娘头像与Q版" / "Gemini五姐妹")]
         + [(p, f"其他AI/{p.stem}") for p in list_imgs(ai_root / "模型娘头像与Q版" / "其他AI")]
         + [(p, f"Q版/{p.stem}") for p in list_imgs(ai_root / "模型娘头像与Q版" / "其他AI_Q版小人")]
         + [(p, f"告别曲/{p.stem}") for p in list_imgs(ai_root / "告别曲立绘与客串" / "告别曲主立绘")]
@@ -230,8 +229,8 @@ def build_all_sheets() -> None:
     )
     render_sheet(
         OUT_DIR / "04_总览_角色立绘_Gemini与AI拟人企划.jpg",
-        "角色立绘全览 · Gemini 与 AI 拟人企划（幻觉 PV / 模型娘 / 告别曲）",
-        f"包含《Gemini认为你出现了幻觉》高清立绘、模型娘头像与 Q 版、告别曲主立绘与客串，共 {len(ai_items)} 张",
+        "角色立绘全览 · Gemini 与 AI 拟人企划（模型娘 / 告别曲）",
+        f"包含模型娘头像与 Q 版、告别曲主立绘与客串，共 {len(ai_items)} 张",
         ai_items,
         cols=9,
         thumb_w=270,
